@@ -51,8 +51,9 @@
 
 </div>
 
-<!--> 💡 To feature more projects, copy one `<a>` block above and change `username` and `repo`.-->
-
+<!--
+> 💡 To feature more projects, copy one `<a>` block above and change `username` and `repo`.
+-->
 ---
 
 ## 📊 GitHub Analytics
