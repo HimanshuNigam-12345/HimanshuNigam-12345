@@ -38,11 +38,11 @@
 
 ---
 
+<!--
 ## 🌟 Featured Projects
 
 <div align="center">
 
-<!--
 <a href="https://github.com/HimanshuNigam-12345/Dual_GUI_AI_assistant">
   <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=HimanshuNigam-12345&repo=Dual_GUI_AI_assistant&theme=tokyonight&hide_border=true" alt="Dual_GUI_AI_assistant" />
 </a>
