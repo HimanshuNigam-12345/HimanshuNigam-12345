@@ -9,8 +9,8 @@
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=udaysharmadey&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
-<img src="https://img.shields.io/github/followers/udaysharmadey?label=Followers&style=flat&logo=github&color=0e75b6" alt="followers" />
+<img src="https://komarev.com/ghpvc/?username=HimanshuNigam-12345&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
+<img src="https://img.shields.io/github/followers/HimanshuNigam-12345?label=Followers&style=flat&logo=github&color=0e75b6" alt="followers" />
 
 </div>
 
@@ -59,22 +59,27 @@
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=udaysharmadey&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=udaysharmadey&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
+<img src="https://img.shields.io/github/followers/HimanshuNigam-12345?style=for-the-badge&logo=github&color=0e75b6" alt="Followers" />
+<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FHimanshuNigam-12345&query=%24.public_repos&label=Public%20Repos&style=for-the-badge&logo=github&color=7b2ff7" alt="Public repos" />
+
+<br/><br/>
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=HimanshuNigam-12345&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HimanshuNigam-12345&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
 
 <br/>
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=udaysharmadey&theme=tokyonight" alt="Profile details" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=HimanshuNigam-12345&theme=tokyonight" alt="Profile details" />
 
 <br/>
 
-<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=udaysharmadey&theme=tokyonight" alt="Repos per language" />
-<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=udaysharmadey&theme=tokyonight" alt="Most commit language" />
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=HimanshuNigam-12345&theme=tokyonight" alt="Repos per language" />
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=HimanshuNigam-12345&theme=tokyonight" alt="Most commit language" />
 
 <br/>
 
-<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=udaysharmadey&theme=tokyonight" alt="Stats" />
-<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=udaysharmadey&theme=tokyonight&utcOffset=5.5" alt="Productive time" />
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=HimanshuNigam-12345&theme=tokyonight" alt="Stats" />
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=HimanshuNigam-12345&theme=tokyonight&utcOffset=5.5" alt="Productive time" />
 
 </div>
 
@@ -84,7 +89,7 @@
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com/?user=udaysharmadey&theme=tokyonight&hide_border=true" alt="Contribution streak" />
+<img src="https://streak-stats.demolab.com/?user=HimanshuNigam-12345&theme=tokyonight&hide_border=true" alt="Contribution streak" />
 
 </div>
 
@@ -94,7 +99,11 @@
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=udaysharmadey&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Activity%20Graph" alt="Activity graph" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=HimanshuNigam-12345&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Activity%20Graph" alt="Activity graph" />
+
+<br/>
+
+<img src="https://ghchart.rshah.org/0e75b6/HimanshuNigam-12345" alt="Contribution calendar" />
 
 </div>
 
@@ -105,7 +114,7 @@
 <div align="center">
 
 <a href="https://github.com/ryo-ma/github-profile-trophy">
-  <img src="https://github-profile-trophy.vercel.app/?username=udaysharmadey&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=10" alt="Trophies" />
+  <img src="https://github-profile-trophy.vercel.app/?username=HimanshuNigam-12345&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=10" alt="Trophies" />
 </a>
 
 </div>
