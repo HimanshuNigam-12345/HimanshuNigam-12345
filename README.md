@@ -3,7 +3,7 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=himanshunigam-12345&label=Profile%20views&color=0e75b6&style=flat" alt="himanshunigam-12345" /> </p>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=himanshunigam-12345" alt="himanshunigam-12345" /></a> </p>
+<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=himanshunigam-12345"/></a> </p>
 
 - 🔭 I’m currently working on [Dual_GUI_AI_assistant](https://github.com/HimanshuNigam-12345/Dual_GUI_AI_assistant)
 
