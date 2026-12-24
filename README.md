@@ -1,7 +1,7 @@
 <!-- ===== HEADER ===== -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,100:7b2ff7&height=200&section=header&text=Hi%2C%20I'm%20Himanshu%20👋&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Frontend%20Developer%20%7C%20Full%20Stack%20Learner%20%7C%20AI%20Enthusiast&descAlignY=58&descSize=16" alt="header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,100:7b2ff7&height=200&section=header&text=Hi%2C%20I'm%20Himanshu%20👋&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Backend%20Developer%20%7C%20Full%20Stack%20Learner%20%7C%20AI%20Enthusiast&descAlignY=58&descSize=16" alt="header" />
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=0E75B6&center=true&vCenter=true&width=600&lines=Passionate+frontend+developer+from+India;Building+Dual_GUI_AI_assistant;Learning+AI+literacy;Open+to+collaborating+on+open+source" alt="Typing SVG" />
